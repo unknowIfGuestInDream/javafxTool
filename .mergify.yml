@@ -85,7 +85,7 @@ pull_request_rules:
           - test
   - name: Title Validator comment
     conditions:
-      - "status-failure=Title Validator"
+      - "check-failure=Title Validator"
       - "-closed"
       - "-merged"
     actions:
@@ -97,7 +97,7 @@ pull_request_rules:
           The title needs to start with (docs|feat|test|style|build|chore|fix|revert|ci|release|bot)
   - name: mergefreeze check comment
     conditions:
-      - "status-failure=mergefreeze"
+      - "check-failure=mergefreeze"
       - author!=dependabot[bot]
       - author!=imgbot[bot]
       - "-closed"
@@ -109,7 +109,7 @@ pull_request_rules:
           The current code is frozen, please wait for the unfreeze to merge.
   - name: GitGuardian check comment
     conditions:
-      - "status-failure=GitGuardian Security Checks"
+      - "check-failure=GitGuardian Security Checks"
       - author!=dependabot[bot]
       - author!=imgbot[bot]
       - "-closed"
@@ -122,7 +122,7 @@ pull_request_rules:
           Please remove this sensitive data.
   - name: Build check comment
     conditions:
-      - "status-failure=build (21)"
+      - "check-failure=build (21)"
       - author!=dependabot[bot]
       - author!=imgbot[bot]
       - "-closed"
@@ -135,7 +135,7 @@ pull_request_rules:
           Please confirm that the compilation is passed before submitting.
   - name: Lint check comment
     conditions:
-      - "status-failure=Lint Code Base"
+      - "check-failure=Lint Code Base"
       - author!=dependabot[bot]
       - author!=imgbot[bot]
       - "-closed"
@@ -148,7 +148,7 @@ pull_request_rules:
           Please modify the code specifications according to the instructions.
   - name: Dependency-review check comment
     conditions:
-      - "status-failure=dependency-review"
+      - "check-failure=dependency-review"
       - author!=dependabot[bot]
       - author!=imgbot[bot]
       - "-closed"
@@ -173,10 +173,10 @@ pull_request_rules:
           Could you please fix them?
   - name: All check pass comment
     conditions:
-      - status-success=Title Validator
-      - status-success=dependency-review
-      - status-success=build (21)
-      - status-success=GitGuardian Security Checks
+      - check-success=Title Validator
+      - check-success=dependency-review
+      - check-success=build (21)
+      - check-success=GitGuardian Security Checks
       - "-closed"
       - "-draft"
       - "-conflict"
@@ -204,12 +204,12 @@ pull_request_rules:
       - author!=unknowIfGuestInDream
       - author!=dependabot[bot]
       - "#approved-reviews-by>=1"
-      - status-success=Title Validator
-      - status-success=dependency-review
-      - status-success=build (21)
-      - status-success=GitGuardian Security Checks
-      - status-success=mergefreeze
-      - status-success=WIP
+      - check-success=Title Validator
+      - check-success=dependency-review
+      - check-success=build (21)
+      - check-success=GitGuardian Security Checks
+      - check-success=mergefreeze
+      - check-success=WIP
       - label!=invalid
       - "-closed"
       - "-draft"
@@ -246,7 +246,7 @@ pull_request_rules:
     conditions:
       - author=dependabot[bot]
       - "#approved-reviews-by>=1"
-      - "-status-failure=Title Validator"
+      - "-check-failure=Title Validator"
       - label!=invalid
       - "-closed"
       - "-draft"
@@ -258,7 +258,7 @@ pull_request_rules:
   - name: Extra dependabot[bot]
     conditions:
       - author=dependabot[bot]
-      - "-status-failure=Title Validator"
+      - "-check-failure=Title Validator"
       - label!=invalid
       - label!=github_actions
       - "-closed"
@@ -275,7 +275,7 @@ pull_request_rules:
   - name: automatic merge for ImgBot pull requests
     conditions:
       - author=imgbot[bot]
-      - "-status-failure=Title Validator"
+      - "-check-failure=Title Validator"
       - "#approved-reviews-by>=1"
       - label!=invalid
       - "-closed"
