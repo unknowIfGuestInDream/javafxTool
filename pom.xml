@@ -168,7 +168,7 @@
         <jaxb.version>4.0.9</jaxb.version>
         <jakarta.jaxb.version>4.0.9</jakarta.jaxb.version>
         <formsfx.version>11.6.0</formsfx.version>
-        <jython.version>2.7.4</jython.version>
+        <jython.version>2.7.5</jython.version>
         <violations.version>3.0.3</violations.version>
         <asm.version>9.11.1</asm.version>
         <pmd.version>7.29.0</pmd.version>
