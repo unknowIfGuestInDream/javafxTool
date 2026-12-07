@@ -114,7 +114,7 @@
         <poi-ooxml.version>6.0.0</poi-ooxml.version>
         <freemarker.version>2.3.35</freemarker.version>
         <aviator.version>5.4.4</aviator.version>
-        <jaxen.version>2.0.6</jaxen.version>
+        <jaxen.version>2.1.0</jaxen.version>
         <sikulixapi.version>2.0.5</sikulixapi.version>
         <hutool.version>5.8.48</hutool.version>
         <commons-lang3.version>3.22.0</commons-lang3.version>
