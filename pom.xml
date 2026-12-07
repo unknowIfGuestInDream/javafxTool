@@ -153,7 +153,7 @@
         <bootstrapfx.version>0.4.0</bootstrapfx.version>
         <ikonli.version>12.4.0</ikonli.version>
         <richtextfx.version>0.11.7</richtextfx.version>
-        <groovy.version>6.0.0</groovy.version>
+        <groovy.version>6.0.1</groovy.version>
         <thumbnailator.version>0.4.21</thumbnailator.version>
         <gson.version>2.15.0</gson.version>
         <tabula.version>1.0.5</tabula.version>
