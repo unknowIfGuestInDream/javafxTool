@@ -83,7 +83,7 @@ module com.tlcsdm.core {
     requires static jssc;
     requires static com.fazecast.jSerialComm;
     requires static com.github.oshi;
-    requires static zip4j;
+    requires static net.lingala.zip4j;
     requires static org.apache.commons.compress;
     requires static org.apache.commons.imaging;
     requires static net.jonathangiles.tools.teenyhttpd;
